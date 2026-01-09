@@ -6,6 +6,15 @@ const { JobDescriptionParameters } = require('./Dto/JobDescriptionParameters');
  */
 class SharpApiJobDescriptionService extends SharpApiCoreService {
   /**
+   * Creates a new SharpApiJobDescriptionService instance
+   * @param {string} apiKey - Your SharpAPI API key
+   * @param {string} [apiBaseUrl='https://sharpapi.com/api/v1'] - API base URL
+   */
+  constructor(apiKey, apiBaseUrl = 'https://sharpapi.com/api/v1') {
+    super(apiKey, apiBaseUrl, '@sharpapi/sharpapi-node-job-description/1.0.1');
+  }
+
+  /**
    * Generates a job description based on a set of parameters
    * provided via JobDescriptionParameters DTO object.
    * This endpoint provides concise job details in the response format,
