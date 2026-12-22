@@ -1,4 +1,5 @@
-const { SharpApiCoreService, SharpApiJobTypeEnum } = require('@sharpapi/sharpapi-node-core');
+const { SharpApiCoreService } = require('@sharpapi/sharpapi-node-core');
+const { name, version } = require('../package.json');
 const { JobDescriptionParameters } = require('./Dto/JobDescriptionParameters');
 
 /**
@@ -11,7 +12,7 @@ class SharpApiJobDescriptionService extends SharpApiCoreService {
    * @param {string} [apiBaseUrl='https://sharpapi.com/api/v1'] - API base URL
    */
   constructor(apiKey, apiBaseUrl = 'https://sharpapi.com/api/v1') {
-    super(apiKey, apiBaseUrl, '@sharpapi/sharpapi-node-job-description/1.0.1');
+    super(apiKey, apiBaseUrl, `${name}/${version}`);
   }
 
   /**
@@ -27,7 +28,7 @@ class SharpApiJobDescriptionService extends SharpApiCoreService {
    */
   async generateJobDescription(jobDescriptionParameters) {
     const data = jobDescriptionParameters.toJSON();
-    const response = await this.makeRequest('POST', SharpApiJobTypeEnum.HR_JOB_DESCRIPTION.url, data);
+    const response = await this.makeRequest('POST', '/hr/job_description', data);
     return this.parseStatusUrl(response);
   }
 }
