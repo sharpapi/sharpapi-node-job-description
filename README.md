@@ -9,6 +9,8 @@
 
 **SharpAPI Job Description Generator** creates comprehensive, professional job descriptions based on role requirements. Streamlines recruitment by generating well-structured job postings quickly.
 
+Learn more about the [Job Description Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/job-description-generator) on SharpAPI.com.
+
 ---
 
 ## 📋 Table of Contents
@@ -148,6 +150,12 @@ API errors throw `SharpApiError` (from `@sharpapi/sharpapi-node-core`) with `sta
 - [@sharpapi/sharpapi-node-parse-resume](https://www.npmjs.com/package/@sharpapi/sharpapi-node-parse-resume)
 - [@sharpapi/sharpapi-node-related-skills](https://www.npmjs.com/package/@sharpapi/sharpapi-node-related-skills)
 - [@sharpapi/sharpapi-node-related-job-positions](https://www.npmjs.com/package/@sharpapi/sharpapi-node-related-job-positions)
+
+Related APIs on SharpAPI.com:
+
+- [Related Job Positions Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/related-job-positions-generator)
+- [Related Skills Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/related-skills-generator)
+- [Resume/CV Job Match Score API](https://sharpapi.com/en/catalog/ai/hr-tech/resume-cv-job-match-score)
 
 ---
 
